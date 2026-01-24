@@ -1,0 +1,25 @@
+/* div {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    margin: 20px auto;
+    padding: 50px;
+    border-left: 5px double violet;
+    border-right: 5px dashed #00ffff;
+} */
+
+div {
+    width: 600px;
+    margin: 10px auto;
+    box-sizing: border-box;
+}
+
+.satu {
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+.dua {
+    background-color: lightblue;
+    padding: 30px;
+}

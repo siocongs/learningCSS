@@ -1,0 +1,33 @@
+.hello:link {
+    color: green;
+  }
+  
+  .hello:hover {
+    font-family: monospace;
+    font-size: 20px;
+    text-decoration: none;
+    color: orange;
+  }
+  
+  .hello:active {
+    font-style: italic;
+  }
+  
+  .hello:visited {
+    color: red;
+  }
+  
+  
+  
+  
+  li:nth-child(even) a {
+    color: lightblue;
+  }
+  
+  li:nth-child(even) a:hover {
+    color: red;
+  }
+  
+  p:last-of-type {
+    color: pink;
+  }

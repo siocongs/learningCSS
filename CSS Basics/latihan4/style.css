@@ -1,0 +1,9 @@
+body {
+    background-color: #999999;
+    background-image: url(img/alyona.jpg);
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: 600px;
+
+    /* background: wheat url(img/alyona.jpg) 500px no-repeat; */
+}

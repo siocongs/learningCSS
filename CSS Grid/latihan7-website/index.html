@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STORE ID</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:wght@200;400&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header class="header">
+            <div class="hero">
+                <h2 class="heading">Store ID</h2>
+                <p class="sub-heading">Hoodies, T-shirts, and more</p>
+            </div>
+            <div class="features features-1">
+                <h4 class="price">IDR 250K</h4>
+                <p class="item">Hoodie</p>
+            </div>
+            <div class="features features-2">
+                <h4 class="price">IDR 100K</h4>
+                <p class="item">T-shirt</p>
+            </div>
+        </header>
+
+        <nav class="menu">
+            <div class="menu-toggle">
+                <input type="checkbox" name="" id="">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="brand">
+                <h1>STORE ID</h1>
+            </div>
+            <ul class="menu-list">
+                <li><a href="">Home</a></li>
+                <li><a href="">Products</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Gallery</a></li>
+            </ul>
+        </nav>
+
+        <section class="services">
+            <div class="service">
+                <div class="icon">💻</div>
+                <h3>Service 1</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Praesentium suscipit atque ab nesciunt, placeat velit?</p>
+            </div>
+            <div class="service">
+                <div class="icon">📝</div>
+                <h3>Service 2</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Praesentium suscipit atque ab nesciunt, placeat velit?</p>
+            </div>
+            <div class="service">
+                <div class="icon">🪏</div>
+                <h3>Service 3</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Praesentium suscipit atque ab nesciunt, placeat velit?</p>
+            </div>
+            <div class="service">
+                <div class="icon">👕</div>
+                <h3>Service 4</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Praesentium suscipit atque ab nesciunt, placeat velit?</p>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <h2>Gallery</h2>
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+            <img src="banner.jpg" alt="">
+        </section>
+
+    </div>
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle input');
+        const nav = document.querySelector('nav ul');
+
+        menuToggle.addEventListener('click', function() {
+            nav.classList.toggle('slide');
+        });
+    </script>
+</body>
+</html>
